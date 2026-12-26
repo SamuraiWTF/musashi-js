@@ -18,7 +18,7 @@
     "uuid": "^3.3.2"
   },
   "scripts": {
-    "start": "nodemon index.js",
+    "start": "node index.js",
     "test": "nyc --reporter=text mocha"
   },
   "devDependencies": {
